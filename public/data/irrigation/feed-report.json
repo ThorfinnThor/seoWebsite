@@ -1,12 +1,12 @@
 {
-  "candidateRows": 557,
-  "candidateToProductRate": 54.4,
+  "candidateRows": 558,
+  "candidateToProductRate": 54.5,
   "failedFeeds": 0,
-  "generatedAt": "2026-11-28T11:42:37.739Z",
+  "generatedAt": "2026-11-29T11:54:50.097Z",
   "issues": {
     "incomplete-product-data": 254,
     "missing-product-kind": 254,
-    "unconfirmed-system-compatibility": 467
+    "unconfirmed-system-compatibility": 468
   },
   "linkVerification": {
     "verified": 72
@@ -14,7 +14,7 @@
   "merchants": {
     "Globus Baumarkt DE": 72
   },
-  "normalizedProducts": 303,
+  "normalizedProducts": 304,
   "offers": 72,
   "priceStatsEur": {
     "max": 278,
@@ -25,8 +25,8 @@
   "publishedProducts": 72,
   "quarantinedProducts": 0,
   "reviewedProducts": 72,
-  "reviewQueue": 485,
-  "rows": 172140,
+  "reviewQueue": 486,
+  "rows": 172112,
   "schemaVersion": 1,
   "sourceFeeds": 9,
   "successfulFeeds": 9

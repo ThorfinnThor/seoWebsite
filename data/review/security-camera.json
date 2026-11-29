@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T11:42:37.739Z",
+  "generatedAt": "2026-11-29T11:54:50.097Z",
   "products": [
     {
       "brand": "eufy",
@@ -15,7 +15,7 @@
         "placement": "outdoor",
         "resolution": "4k",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-28T11:42:16.336Z"
+        "sourceUpdatedAt": "2026-11-29T11:54:24.182Z"
       },
       "gtin": "0194644239213",
       "id": "gtin:0194644239213",
@@ -50,7 +50,7 @@
         "placement": "outdoor",
         "power": "battery",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-28T11:42:16.337Z"
+        "sourceUpdatedAt": "2026-11-29T11:54:24.184Z"
       },
       "gtin": "4047976629497",
       "id": "gtin:4047976629497",
@@ -63,10 +63,10 @@
       "merchants": [
         "tink DE"
       ],
-      "minBasePriceEur": 319.95,
+      "minBasePriceEur": 309.95,
       "name": "Homematic IP Akku-Außenkamera - 3MP, WLAN - 2er-Set",
       "offerCount": 1,
-      "priority": 142,
+      "priority": 141,
       "riskTier": "normal"
     },
     {
@@ -84,7 +84,7 @@
         "power": "solar",
         "resolution": "4k",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-28T11:42:16.329Z"
+        "sourceUpdatedAt": "2026-11-29T11:54:24.168Z"
       },
       "gtin": "0194644293888",
       "id": "gtin:0194644293888",
@@ -104,6 +104,40 @@
       "riskTier": "normal"
     },
     {
+      "brand": "Abus",
+      "candidateAttributes": {
+        "brand": "Abus",
+        "cameraCount": 2,
+        "connection": "wifi",
+        "dataQuality": "feed",
+        "gtin": "4003318981449",
+        "id": "gtin:4003318981449",
+        "integratedLight": false,
+        "name": "ABUS WLAN Licht Außen-Kamera - 2er-Set",
+        "panTilt": false,
+        "reviewed": false,
+        "sourceUpdatedAt": "2026-11-29T11:54:24.161Z"
+      },
+      "gtin": "4003318981449",
+      "id": "gtin:4003318981449",
+      "imageUrl": "https://www.tink.de/cdn/503862/media/catalog/product/a/b/abus_wlan_licht_2er.jpg",
+      "issues": [
+        "incomplete-product-data",
+        "missing-placement",
+        "missing-power-source",
+        "missing-resolution"
+      ],
+      "merchantProductUrl": "https://www.tink.de/p/abus-wlan-licht-aussenkamera-2er-set",
+      "merchants": [
+        "tink DE"
+      ],
+      "minBasePriceEur": 279.95,
+      "name": "ABUS WLAN Licht Außen-Kamera - 2er-Set",
+      "offerCount": 1,
+      "priority": 138,
+      "riskTier": "normal"
+    },
+    {
       "brand": "Ring",
       "candidateAttributes": {
         "brand": "Ring",
@@ -116,7 +150,7 @@
         "panTilt": false,
         "power": "battery",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-28T11:42:16.255Z"
+        "sourceUpdatedAt": "2026-11-29T11:54:24.104Z"
       },
       "gtin": "842861107470",
       "id": "gtin:842861107470",
@@ -150,7 +184,7 @@
         "name": "Aqara Camera Hub G5 Pro - Wifi (32 GB) - 2er-Set",
         "panTilt": false,
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-28T11:42:16.331Z"
+        "sourceUpdatedAt": "2026-11-29T11:54:24.172Z"
       },
       "gtin": "6975833358113",
       "id": "gtin:6975833358113",
@@ -184,7 +218,7 @@
         "panTilt": false,
         "placement": "outdoor",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-28T11:42:16.339Z"
+        "sourceUpdatedAt": "2026-11-29T11:54:24.187Z"
       },
       "gtin": "194644111984",
       "id": "gtin:194644111984",
@@ -218,7 +252,7 @@
         "panTilt": true,
         "placement": "outdoor",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-28T11:42:16.332Z"
+        "sourceUpdatedAt": "2026-11-29T11:54:24.175Z"
       },
       "gtin": "8885020629200",
       "id": "gtin:8885020629200",
@@ -252,7 +286,7 @@
         "panTilt": false,
         "placement": "outdoor",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-28T11:42:16.258Z"
+        "sourceUpdatedAt": "2026-11-29T11:54:24.110Z"
       },
       "gtin": "194644107277",
       "id": "gtin:194644107277",
@@ -267,10 +301,10 @@
       "merchants": [
         "tink DE"
       ],
-      "minBasePriceEur": 174.95,
+      "minBasePriceEur": 184.95,
       "name": "eufyCam 3 - Zusatzkamera 2er-Set",
       "offerCount": 1,
-      "priority": 127,
+      "priority": 128,
       "riskTier": "normal"
     },
     {
@@ -287,7 +321,7 @@
         "placement": "outdoor",
         "resolution": "4k",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-28T11:42:16.336Z"
+        "sourceUpdatedAt": "2026-11-29T11:54:24.183Z"
       },
       "gtin": "840414644557",
       "id": "gtin:840414644557",
@@ -321,7 +355,7 @@
         "panTilt": false,
         "power": "poe",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-28T11:42:16.332Z"
+        "sourceUpdatedAt": "2026-11-29T11:54:24.173Z"
       },
       "gtin": "6975833354986",
       "id": "gtin:6975833354986",
@@ -355,7 +389,7 @@
         "panTilt": false,
         "placement": "outdoor",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-28T11:42:16.337Z"
+        "sourceUpdatedAt": "2026-11-29T11:54:24.184Z"
       },
       "gtin": "4003318116162",
       "id": "gtin:4003318116162",
@@ -390,7 +424,7 @@
         "placement": "outdoor",
         "resolution": "4k",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-28T11:42:16.330Z"
+        "sourceUpdatedAt": "2026-11-29T11:54:24.172Z"
       },
       "gtin": "4003318419157",
       "id": "gtin:4003318419157",

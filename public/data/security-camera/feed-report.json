@@ -1,14 +1,14 @@
 {
-  "candidateRows": 25,
-  "candidateToProductRate": 12,
+  "candidateRows": 27,
+  "candidateToProductRate": 11.1,
   "failedFeeds": 0,
-  "generatedAt": "2026-11-28T11:42:37.739Z",
+  "generatedAt": "2026-11-29T11:54:50.097Z",
   "issues": {
-    "incomplete-product-data": 22,
+    "incomplete-product-data": 24,
     "missing-connection": 16,
-    "missing-placement": 5,
-    "missing-power-source": 16,
-    "missing-resolution": 15
+    "missing-placement": 6,
+    "missing-power-source": 18,
+    "missing-resolution": 16
   },
   "linkVerification": {
     "verified": 30
@@ -27,8 +27,8 @@
   "publishedProducts": 26,
   "quarantinedProducts": 0,
   "reviewedProducts": 26,
-  "reviewQueue": 12,
-  "rows": 172140,
+  "reviewQueue": 13,
+  "rows": 172112,
   "schemaVersion": 1,
   "sourceFeeds": 9,
   "successfulFeeds": 9

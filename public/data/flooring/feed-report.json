@@ -1,14 +1,14 @@
 {
-  "candidateRows": 1971,
-  "candidateToProductRate": 69.8,
+  "candidateRows": 1973,
+  "candidateToProductRate": 69.7,
   "failedFeeds": 0,
-  "generatedAt": "2026-11-28T11:42:37.739Z",
+  "generatedAt": "2026-11-29T11:54:50.097Z",
   "issues": {
-    "incomplete-product-data": 595,
-    "missing-package-coverage": 1720,
+    "incomplete-product-data": 597,
+    "missing-package-coverage": 1722,
     "missing-plank-dimensions": 865,
-    "unknown-flooring-type": 470,
-    "unknown-installation": 1640
+    "unknown-flooring-type": 472,
+    "unknown-installation": 1642
   },
   "linkVerification": {
     "blocked": 43,
@@ -29,8 +29,8 @@
   "publishedProducts": 80,
   "quarantinedProducts": 0,
   "reviewedProducts": 80,
-  "reviewQueue": 1888,
-  "rows": 172140,
+  "reviewQueue": 1890,
+  "rows": 172112,
   "schemaVersion": 1,
   "sourceFeeds": 9,
   "successfulFeeds": 9
