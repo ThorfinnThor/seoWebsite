@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-11-29T11:54:50.097Z",
+  "generatedAt": "2026-11-30T13:35:02.314Z",
   "schemaVersion": 1,
   "verticals": {
     "dehumidifier": {
       "catalog": "/data/dehumidifier/catalog.json",
-      "generatedAt": "2026-11-29T11:54:50.097Z"
+      "generatedAt": "2026-11-30T13:35:02.314Z"
     },
     "flooring": {
       "catalog": "/data/flooring/catalog.json",
-      "generatedAt": "2026-11-29T11:54:50.097Z"
+      "generatedAt": "2026-11-30T13:35:02.314Z"
     },
     "garden-house": {
       "catalog": "/data/garden-house/catalog.json",
-      "generatedAt": "2026-11-29T11:54:50.097Z"
+      "generatedAt": "2026-11-30T13:35:02.314Z"
     },
     "irrigation": {
       "catalog": "/data/irrigation/catalog.json",
-      "generatedAt": "2026-11-29T11:54:50.097Z"
+      "generatedAt": "2026-11-30T13:35:02.314Z"
     },
     "project-products": {
       "catalog": "/data/project-products/catalog.json",
-      "generatedAt": "2026-11-29T11:54:50.097Z"
+      "generatedAt": "2026-11-30T13:35:02.314Z"
     },
     "robot-mower": {
       "catalog": "/data/robot-mower/catalog.json",
-      "generatedAt": "2026-11-29T11:54:50.097Z"
+      "generatedAt": "2026-11-30T13:35:02.314Z"
     },
     "security-camera": {
       "catalog": "/data/security-camera/catalog.json",
-      "generatedAt": "2026-11-29T11:54:50.097Z"
+      "generatedAt": "2026-11-30T13:35:02.314Z"
     }
   }
 }

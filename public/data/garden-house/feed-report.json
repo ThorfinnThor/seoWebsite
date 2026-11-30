@@ -2,7 +2,7 @@
   "candidateRows": 769,
   "candidateToProductRate": 52.9,
   "failedFeeds": 0,
-  "generatedAt": "2026-11-29T11:54:50.097Z",
+  "generatedAt": "2026-11-30T13:35:02.314Z",
   "issues": {
     "missing-material": 101,
     "missing-or-ambiguous-dimensions": 351,
@@ -28,7 +28,7 @@
   "quarantinedProducts": 17,
   "reviewedProducts": 407,
   "reviewQueue": 362,
-  "rows": 172112,
+  "rows": 172160,
   "schemaVersion": 1,
   "sourceFeeds": 9,
   "successfulFeeds": 9

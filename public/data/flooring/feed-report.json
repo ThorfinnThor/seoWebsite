@@ -1,12 +1,12 @@
 {
-  "candidateRows": 1973,
+  "candidateRows": 1972,
   "candidateToProductRate": 69.7,
   "failedFeeds": 0,
-  "generatedAt": "2026-11-29T11:54:50.097Z",
+  "generatedAt": "2026-11-30T13:35:02.314Z",
   "issues": {
     "incomplete-product-data": 597,
     "missing-package-coverage": 1722,
-    "missing-plank-dimensions": 865,
+    "missing-plank-dimensions": 864,
     "unknown-flooring-type": 472,
     "unknown-installation": 1642
   },
@@ -18,7 +18,7 @@
     "Globus Baumarkt DE": 37,
     "Woodstore24 DE/AT": 43
   },
-  "normalizedProducts": 1376,
+  "normalizedProducts": 1375,
   "offers": 80,
   "priceStatsEur": {
     "max": 286.57,
@@ -29,8 +29,8 @@
   "publishedProducts": 80,
   "quarantinedProducts": 0,
   "reviewedProducts": 80,
-  "reviewQueue": 1890,
-  "rows": 172112,
+  "reviewQueue": 1889,
+  "rows": 172160,
   "schemaVersion": 1,
   "sourceFeeds": 9,
   "successfulFeeds": 9

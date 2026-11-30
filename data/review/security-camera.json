@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T11:54:50.097Z",
+  "generatedAt": "2026-11-30T13:35:02.314Z",
   "products": [
     {
       "brand": "eufy",
@@ -15,7 +15,7 @@
         "placement": "outdoor",
         "resolution": "4k",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-29T11:54:24.182Z"
+        "sourceUpdatedAt": "2026-11-30T13:34:39.111Z"
       },
       "gtin": "0194644239213",
       "id": "gtin:0194644239213",
@@ -50,7 +50,7 @@
         "placement": "outdoor",
         "power": "battery",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-29T11:54:24.184Z"
+        "sourceUpdatedAt": "2026-11-30T13:34:39.113Z"
       },
       "gtin": "4047976629497",
       "id": "gtin:4047976629497",
@@ -84,7 +84,7 @@
         "power": "solar",
         "resolution": "4k",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-29T11:54:24.168Z"
+        "sourceUpdatedAt": "2026-11-30T13:34:39.103Z"
       },
       "gtin": "0194644293888",
       "id": "gtin:0194644293888",
@@ -116,7 +116,7 @@
         "name": "ABUS WLAN Licht Außen-Kamera - 2er-Set",
         "panTilt": false,
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-29T11:54:24.161Z"
+        "sourceUpdatedAt": "2026-11-30T13:34:39.099Z"
       },
       "gtin": "4003318981449",
       "id": "gtin:4003318981449",
@@ -150,7 +150,7 @@
         "panTilt": false,
         "power": "battery",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-29T11:54:24.104Z"
+        "sourceUpdatedAt": "2026-11-30T13:34:39.089Z"
       },
       "gtin": "842861107470",
       "id": "gtin:842861107470",
@@ -184,7 +184,7 @@
         "name": "Aqara Camera Hub G5 Pro - Wifi (32 GB) - 2er-Set",
         "panTilt": false,
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-29T11:54:24.172Z"
+        "sourceUpdatedAt": "2026-11-30T13:34:39.105Z"
       },
       "gtin": "6975833358113",
       "id": "gtin:6975833358113",
@@ -218,7 +218,7 @@
         "panTilt": false,
         "placement": "outdoor",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-29T11:54:24.187Z"
+        "sourceUpdatedAt": "2026-11-30T13:34:39.116Z"
       },
       "gtin": "194644111984",
       "id": "gtin:194644111984",
@@ -252,7 +252,7 @@
         "panTilt": true,
         "placement": "outdoor",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-29T11:54:24.175Z"
+        "sourceUpdatedAt": "2026-11-30T13:34:39.106Z"
       },
       "gtin": "8885020629200",
       "id": "gtin:8885020629200",
@@ -274,40 +274,6 @@
       "riskTier": "normal"
     },
     {
-      "brand": "eufy",
-      "candidateAttributes": {
-        "brand": "eufy",
-        "cameraCount": 2,
-        "dataQuality": "feed",
-        "gtin": "194644107277",
-        "id": "gtin:194644107277",
-        "integratedLight": false,
-        "name": "eufyCam 3 - Zusatzkamera 2er-Set",
-        "panTilt": false,
-        "placement": "outdoor",
-        "reviewed": false,
-        "sourceUpdatedAt": "2026-11-29T11:54:24.110Z"
-      },
-      "gtin": "194644107277",
-      "id": "gtin:194644107277",
-      "imageUrl": "https://www.tink.de/cdn/861606/media/catalog/product/t/i/titel1_3_102.jpg",
-      "issues": [
-        "incomplete-product-data",
-        "missing-connection",
-        "missing-power-source",
-        "missing-resolution"
-      ],
-      "merchantProductUrl": "https://www.tink.de/p/eufycam-3-zusatzkamera-2er-set",
-      "merchants": [
-        "tink DE"
-      ],
-      "minBasePriceEur": 184.95,
-      "name": "eufyCam 3 - Zusatzkamera 2er-Set",
-      "offerCount": 1,
-      "priority": 128,
-      "riskTier": "normal"
-    },
-    {
       "brand": "Ring",
       "candidateAttributes": {
         "brand": "Ring",
@@ -321,7 +287,7 @@
         "placement": "outdoor",
         "resolution": "4k",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-29T11:54:24.183Z"
+        "sourceUpdatedAt": "2026-11-30T13:34:39.113Z"
       },
       "gtin": "840414644557",
       "id": "gtin:840414644557",
@@ -355,7 +321,7 @@
         "panTilt": false,
         "power": "poe",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-29T11:54:24.173Z"
+        "sourceUpdatedAt": "2026-11-30T13:34:39.106Z"
       },
       "gtin": "6975833354986",
       "id": "gtin:6975833354986",
@@ -389,7 +355,7 @@
         "panTilt": false,
         "placement": "outdoor",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-29T11:54:24.184Z"
+        "sourceUpdatedAt": "2026-11-30T13:34:39.113Z"
       },
       "gtin": "4003318116162",
       "id": "gtin:4003318116162",
@@ -424,7 +390,7 @@
         "placement": "outdoor",
         "resolution": "4k",
         "reviewed": false,
-        "sourceUpdatedAt": "2026-11-29T11:54:24.172Z"
+        "sourceUpdatedAt": "2026-11-30T13:34:39.104Z"
       },
       "gtin": "4003318419157",
       "id": "gtin:4003318419157",

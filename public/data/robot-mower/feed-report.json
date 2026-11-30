@@ -1,15 +1,15 @@
 {
-  "candidateRows": 294,
+  "candidateRows": 292,
   "candidateToProductRate": 98.3,
   "failedFeeds": 0,
-  "generatedAt": "2026-11-29T11:54:50.097Z",
+  "generatedAt": "2026-11-30T13:35:02.314Z",
   "issues": {
     "ambiguous-stock": 1,
-    "missing-or-ambiguous-slope": 279,
-    "missing-passage-width": 292,
-    "missing-rated-area": 195,
-    "suspicious-price": 116,
-    "unknown-navigation": 249
+    "missing-or-ambiguous-slope": 277,
+    "missing-passage-width": 290,
+    "missing-rated-area": 194,
+    "suspicious-price": 115,
+    "unknown-navigation": 248
   },
   "linkVerification": {
     "verified": 10
@@ -19,7 +19,7 @@
     "Ecovacs DE": 1,
     "Globus Baumarkt DE": 8
   },
-  "normalizedProducts": 289,
+  "normalizedProducts": 287,
   "offers": 10,
   "priceStatsEur": {
     "max": 1599,
@@ -28,10 +28,10 @@
   },
   "productsWithoutOffers": 0,
   "publishedProducts": 10,
-  "quarantinedProducts": 113,
+  "quarantinedProducts": 112,
   "reviewedProducts": 10,
-  "reviewQueue": 279,
-  "rows": 172112,
+  "reviewQueue": 277,
+  "rows": 172160,
   "schemaVersion": 1,
   "sourceFeeds": 9,
   "successfulFeeds": 9

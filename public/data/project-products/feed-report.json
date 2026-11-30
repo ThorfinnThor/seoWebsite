@@ -2,7 +2,7 @@
   "candidateRows": 3764,
   "candidateToProductRate": 100,
   "failedFeeds": 0,
-  "generatedAt": "2026-11-29T11:54:50.097Z",
+  "generatedAt": "2026-11-30T13:35:02.314Z",
   "issues": {
     "incomplete-product-data": 1
   },
@@ -27,7 +27,7 @@
   "quarantinedProducts": 0,
   "reviewedProducts": 543,
   "reviewQueue": 3221,
-  "rows": 172112,
+  "rows": 172160,
   "schemaVersion": 1,
   "sourceFeeds": 9,
   "successfulFeeds": 9

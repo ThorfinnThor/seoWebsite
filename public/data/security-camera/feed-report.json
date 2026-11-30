@@ -1,34 +1,34 @@
 {
-  "candidateRows": 27,
-  "candidateToProductRate": 11.1,
+  "candidateRows": 26,
+  "candidateToProductRate": 11.5,
   "failedFeeds": 0,
-  "generatedAt": "2026-11-29T11:54:50.097Z",
+  "generatedAt": "2026-11-30T13:35:02.314Z",
   "issues": {
-    "incomplete-product-data": 24,
-    "missing-connection": 16,
+    "incomplete-product-data": 23,
+    "missing-connection": 15,
     "missing-placement": 6,
-    "missing-power-source": 18,
-    "missing-resolution": 16
+    "missing-power-source": 16,
+    "missing-resolution": 15
   },
   "linkVerification": {
-    "verified": 30
+    "verified": 8
   },
   "merchants": {
-    "tink DE": 30
+    "tink DE": 8
   },
   "normalizedProducts": 3,
-  "offers": 30,
+  "offers": 8,
   "priceStatsEur": {
-    "max": 530.95,
-    "median": 162.5,
-    "min": 62.9
+    "max": 459.95,
+    "median": 191.975,
+    "min": 68.95
   },
-  "productsWithoutOffers": 1,
-  "publishedProducts": 26,
+  "productsWithoutOffers": 2,
+  "publishedProducts": 10,
   "quarantinedProducts": 0,
-  "reviewedProducts": 26,
-  "reviewQueue": 13,
-  "rows": 172112,
+  "reviewedProducts": 10,
+  "reviewQueue": 12,
+  "rows": 172160,
   "schemaVersion": 1,
   "sourceFeeds": 9,
   "successfulFeeds": 9
