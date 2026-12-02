@@ -226,10 +226,7 @@ export function GuidePage({
           items={displayBreadcrumbs}
         />
         <header>
-          <p className="guide-meta">
-            Von <Link href="/ueber-passendplanen/" rel="author">Schayan Yousefian</Link>
-            <span>Aktualisiert <time dateTime={updatedAt}>{updated}</time></span>
-          </p>
+          <p className="guide-meta">Aktualisiert <time dateTime={updatedAt}>{updated}</time></p>
           <h1>{displayTitle}</h1>
           <p>{displayIntro}</p>
         </header>
