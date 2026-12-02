@@ -67,7 +67,7 @@ export function SecurityCameraArticle({ title, intro, path, summary, wordCount, 
       <header className="camera-guide-header">
         <div>
           <p className="eyebrow">Sicherheitskameras verständlich planen</p>
-          <p className="guide-meta">Von <Link href="/ueber-passendplanen/" rel="author">Schayan Yousefian</Link> · Geprüft am <time dateTime={UPDATED_AT}>8. September 2026</time></p>
+          <p className="guide-meta">Geprüft am <time dateTime={UPDATED_AT}>8. September 2026</time></p>
           <h1>{title}</h1>
           <p>{intro}</p>
         </div>

@@ -62,7 +62,7 @@ export default function HomePage() {
 
       <section className="section home-about" aria-labelledby="home-about-title">
         <h2 id="home-about-title">Wie sich die Seite finanziert</h2>
-        <p>PassendPlanen wird von <Link href="/ueber-passendplanen/">Schayan Yousefian</Link> betrieben. Die Rechner sind kostenlos. Manche Produktlinks sind als Anzeige gekennzeichnet: Kaufst du darüber ein, erhalten wir eine Provision. Was angezeigt wird, hängt von deinen Maßen und den Herstellerangaben ab. Die Provision spielt dabei <Link href="/affiliate-transparenz/">keine Rolle</Link>.</p>
+        <p>Die Rechner sind kostenlos. Mehr zum Projekt <Link href="/ueber-passendplanen/">auf der Über-Seite</Link>. Manche Produktlinks sind als Anzeige gekennzeichnet: Kaufst du darüber ein, erhalten wir eine Provision. Was angezeigt wird, hängt von deinen Maßen und den Herstellerangaben ab. Die Provision spielt dabei <Link href="/affiliate-transparenz/">keine Rolle</Link>.</p>
       </section>
     </>
   );

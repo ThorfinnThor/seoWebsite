@@ -362,7 +362,6 @@ em { font-style: normal; }
 .guide-page header h1 { margin: 0 0 24px; font-size: clamp(2.1rem,4vw,3.1rem); overflow-wrap: break-word; hyphens: none; }
 .guide-page header > p:last-child { color: var(--muted); font-size: 1.18rem; }
 .guide-meta { margin: -4px 0 18px; color: var(--muted); font-size: .88rem; }
-.guide-meta span::before { content: "·"; margin: 0 8px; }
 .guide-meta a, .guide-method a, .guide-sources a { color: var(--green-2); text-underline-offset: 3px; }
 .guide-calculator { margin: -20px 0 80px; }
 .inline-calculator { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; box-shadow: var(--shadow); }

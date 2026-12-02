@@ -111,7 +111,6 @@ for (const page of pages) {
     if (!page.html.includes('"@type":"Article"')) errors.push(`${page.route}: Article JSON-LD fehlt`);
     if (!page.html.includes('<time dateTime="')) errors.push(`${page.route}: maschinenlesbares Prüfdatum fehlt`);
     if (!page.html.includes("Kurzantwort")) errors.push(`${page.route}: sichtbare Kurzantwort fehlt`);
-    if (!page.html.includes('rel="author"')) errors.push(`${page.route}: sichtbarer Autor fehlt`);
   }
   if (scenarioRoutes.has(page.route)) {
     if (!page.html.includes('class="guide-sources"') || !page.html.includes('"citation":[')) errors.push(`${page.route}: Szenario-Ratgeber ohne sichtbare Quellen und Citation`);
