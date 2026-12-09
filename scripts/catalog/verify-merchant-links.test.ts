@@ -26,6 +26,14 @@ describe("merchant link verification", () => {
     expect(merchantTarget({ affiliateUrl: "https://www.awin1.com/cread.php?awinmid=1&awinaffid=2&ued=https%3A%2F%2Fshop.example%2Fitem", merchantUrl: undefined })).toBe("https://shop.example/item");
     expect(merchantTarget({ affiliateUrl: "https://www.awin1.com/cread.php?ued=https%3A%2F%2Fwww.awin1.com%2Fx", merchantUrl: undefined })).toBeUndefined();
   });
+  it("keeps a recent confirmation when the shop blocks the check", () => {
+    const confirmed = { ...offer, linkVerificationStatus: "verified" as const, linkVerifiedAt: "2026-11-20T00:00:00.000Z" };
+    expect(applyLinkVerification(confirmed, "blocked", "2026-12-09T00:00:00.000Z")).toBe(confirmed);
+    expect(applyLinkVerification(confirmed, "unknown", "2026-12-09T00:00:00.000Z")).toBe(confirmed);
+    expect(applyLinkVerification(confirmed, "blocked", "2027-02-01T00:00:00.000Z")).toMatchObject({ linkVerificationStatus: "blocked" });
+    expect(applyLinkVerification({ ...offer, linkVerificationStatus: "blocked" }, "blocked", "2026-12-09T00:00:00.000Z")).toMatchObject({ linkVerificationStatus: "blocked" });
+    expect(applyLinkVerification(confirmed, "not-found", "2026-12-09T00:00:00.000Z")).toBeUndefined();
+  });
   it("deactivates missing targets", async () => expect(await verifyOfferLink(offer, product, async () => new Response("missing", { status: 404 }))).toBe("not-found"));
   it("keeps bot-blocked targets separate", async () => expect(await verifyOfferLink(offer, product, async () => new Response("blocked", { status: 403 }))).toBe("blocked"));
   it("removes invalid targets but retains bot-blocked offers for later manual verification", () => {
