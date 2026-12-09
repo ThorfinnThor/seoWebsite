@@ -225,10 +225,10 @@ const SEO_GUIDES_INITIAL: readonly SeoGuide[] = [
   },
   {
     slug: "trockenbauwand-einfach-oder-doppelt-beplankt",
-    title: "Einfach oder doppelt beplankt? Wann eine Lage reicht",
-    description: "Eine Lage reicht für leichte Trennwände im freigegebenen System. Wann Schallschutz, Brandschutz oder Lasten die doppelte Beplankung nötig machen.",
+    title: "Beplankung im Trockenbau: einfach oder doppelt beplankt?",
+    description: "Beplanken heißt, Platten auf das Ständerwerk zu schrauben. Einfach beplankt ist eine Lage je Seite, doppelt sind zwei. Wann eine Lage reicht und wann nicht.",
     heading: "Einfach oder doppelt beplankt: Die Wandaufgabe entscheidet",
-    intro: "Für eine leichte Trennwand ohne besondere Anforderungen reicht eine Lage je Seite, wenn das gewählte System sie für deine Wandhöhe freigibt. Zwei Lagen sind gefragt, wenn ein geprüfter Wandaufbau sie für Schallschutz, Brandschutz oder Steifigkeit vorsieht. Hier geht es um die Zahl der Gipskartonlagen. Ob statt der zweiten Gipslage OSB sinnvoll ist, klärt der verlinkte Vergleich zur Installationswand.",
+    intro: "Beplanken bedeutet im Trockenbau, Gipskarton- oder andere Platten auf das Ständerwerk zu schrauben. Einfach beplankt heißt eine Plattenlage je Wandseite, doppelt beplankt heißt zwei Lagen mit versetzten Fugen. Für eine leichte Trennwand ohne besondere Anforderungen reicht eine Lage je Seite, wenn das gewählte System sie für deine Wandhöhe freigibt. Zwei Lagen sind gefragt, wenn ein geprüfter Wandaufbau sie für Schallschutz, Brandschutz oder Steifigkeit vorsieht. Hier geht es um die Zahl der Gipskartonlagen. Ob statt der zweiten Gipslage OSB sinnvoll ist, klärt der verlinkte Vergleich zur Installationswand.",
     takeaway: "Wähle die Beplankung nicht nach Quadratmeterpreis, sondern nach Wandhöhe, Lasten, Schall- und Brandschutzanforderung sowie dem freigegebenen System.",
     plannerHref: "/haus/innenausbau/trockenbau-rechner/",
     plannerLabel: "Trockenbau berechnen",

@@ -388,9 +388,9 @@ function gypsumBathroomBoard<T extends EditorialGuide>(guide: T): T {
         "/ratgeber/daten/trockenbauplatten-typen-dicken/",
       ],
     },
-    title: "Gipskarton oder Gipsfaser im Bad?",
+    title: "Trockenbau im Bad: Gipskarton, grüne Platte oder Gipsfaser?",
     heading: "Gipskarton oder Gipsfaser im Bad richtig einordnen",
-    description: "Gipskarton oder Gipsfaser im Bad? Standardplatte, imprägnierte GKBI-Platte und Gipsfaser nach Wandbereich, Spritzwasser und Abdichtung einordnen.",
+    description: "Normale Gipskartonplatten sind für trockene Räume gedacht. Wo im Bad grüne imprägnierte Platten reichen, wann Gipsfaser passt und wo Abdichtung Pflicht ist.",
     intro: "Im Bad wird selten jede Wand gleich beansprucht. Neben dem Spiegel, hinter dem WC und in der Duschecke trifft Wasser ganz unterschiedlich auf die Beplankung. Ob eine normale Gipskartonplatte, eine imprägnierte Variante oder Gipsfaser passt, hängt genau an dieser Verteilung.",
     takeaway: "Eine Standard-Gipskartonplatte ohne Imprägnierung ist für trockene Innenräume gedacht. Für Badwände kommen imprägnierte Gipsplatten oder Gipsfaserplatten infrage, soweit der Hersteller sie für den jeweiligen Bereich vorsieht. Hinter Dusche und Wanne bleibt bei beiden eine Abdichtung auf der Platte Pflicht.",
     sections: [
@@ -485,9 +485,9 @@ function showerBoard<T extends EditorialGuide>(guide: T): T {
         "/ratgeber/daten/trockenbau-feuchtraum-brandschutz-datenluecken/",
       ],
     },
-    title: "Grüne Feuchtraumplatte oder Zementplatte in der Dusche?",
+    title: "Feuchtraumplatten in der Dusche: grüne Platte oder Zementplatte?",
     heading: "Feuchtraumplatte oder Zementbauplatte für Dusche und Bad",
-    description: "Grüne Feuchtraumplatte oder Zementplatte in der Dusche? Duschart, Wasserlast, Plattenwechsel an der Wand und Abdichtung für dein Bad sauber einordnen.",
+    description: "Über Wanne und Duschtasse reicht die grüne Feuchtraumplatte mit Abdichtung oft. Bei bodengleicher Dusche ist die Zementplatte die sicherere Wahl.",
     intro: "Die grüne Feuchtraumplatte ist im Baumarkt die naheliegende Wahl fürs Bad. Spätestens bei der Dusche stellt sich die Frage, ob sie dort noch reicht oder ob eine zementgebundene Platte die sicherere Grundlage ist. Die Antwort hängt stärker an der Duschart als am Plattenpreis.",
     takeaway: "Eine imprägnierte Gipsplatte nimmt weniger Wasser auf als eine Standardplatte, wasserfest ist sie nicht. Über Wanne oder Duschtasse kann sie mit geprüfter Abdichtung zulässig sein. Für stark belastete Flächen wie bodengleiche Duschen werden Zementbauplatten gezielt angeboten, deren Fugen und Befestigungspunkte ebenfalls abgedichtet werden.",
     sections: [

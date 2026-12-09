@@ -126,9 +126,9 @@ function greenhouseSmallGarden<T extends EditorialGuide>(guide: T): T {
         "/garten/gewaechshaus-fundament/",
       ],
     },
-    title: "Blankglas oder Sicherheitsglas (ESG) im Gewächshaus?",
+    title: "Was ist Blankglas? Vergleich mit ESG fürs Gewächshaus",
     heading: "Blankglas oder Sicherheitsglas für das Gewächshaus im kleinen Garten",
-    description: "Blankglas ist beidseitig glattes, klares Glas wie beim Fenster. ESG bricht in kleine Krümel. Wann welches Glas zum Gewächshaus im kleinen Garten passt.",
+    description: "Blankglas ist beidseitig glattes, klares Glas wie beim Fenster. Der Unterschied zu Klarglas und ESG und was er für Preis, Hagel und Kinder bedeutet.",
     intro: "Blankglas ist normales Flachglas mit zwei glatten Oberflächen, vollkommen durchsichtig wie Fensterglas. Einscheibensicherheitsglas (ESG) ist vorgespannt und zerfällt bei einem Bruch in kleine, eher stumpfe Krümel. In einem kleinen Garten steht das Gewächshaus selten weit weg vom Alltag. Der Weg zur Mülltonne, die Terrasse oder der Rasen zum Spielen liegen oft nur ein bis zwei Meter entfernt. Welches Glas besser passt, hängt deshalb stark davon ab, was bei einem Glasbruch passiert und wer sich in der Nähe aufhält.",
     takeaway: "Spielen Kinder in der Nähe, laufen Haustiere am Gewächshaus entlang oder liegt es direkt an einem Weg, spricht viel für ESG. Blankglas kann passen, wenn das Haus abseits steht, niemand dagegen stoßen kann und du die klare Sicht bei einem geringeren Preis bevorzugst. Glasstärke und Rahmenfreigabe musst du beim konkreten Modell prüfen.",
     sections: [

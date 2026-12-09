@@ -199,9 +199,9 @@ function floorHeating<T extends EditorialGuide>(guide: T): T {
       distinctValue: "Die Seite stellt beide Beläge mit derselben Prüfreihenfolge gegenüber, rechnet den Wärmedurchlasswiderstand aus Belag und Unterlage mit gekennzeichneten Beispielwerten nach und trennt Freigaben für Warmwasser- und elektrische Heizung, statt nur ein einzelnes Material zu beschreiben.",
       overlapReview: ["/ratgeber/laminat-auf-fussbodenheizung/", "/ratgeber/daten/bodenbelaege-fussbodenheizung-feuchtraum/", "/ratgeber/bodenbelag-laminat-oder-vinyl/"],
     },
-    title: "Laminat oder Vinyl auf Fußbodenheizung? Eignung prüfen",
+    title: "Vinyl oder Laminat auf Fußbodenheizung: Was ist besser?",
     heading: "Laminat oder Klickvinyl auf Fußbodenheizung",
-    description: "Ist Laminat oder Klickvinyl für Fußbodenheizung geeignet? Wärmewiderstand von Belag und Unterlage addieren, Freigabe, Oberflächentemperatur und Estrich prüfen.",
+    description: "Beide gehen, wenn Belag und Unterlage zusammen unter etwa 0,15 m²K/W bleiben. Dünnes Klickvinyl schafft das meist leichter als Laminat mit dicker Dämmunterlage.",
     intro: "Auf einer Fußbodenheizung muss der Boden Wärme nach oben durchlassen und zugleich Temperaturwechsel vertragen. Ob Laminat oder Klickvinyl besser passt, entscheidet deshalb nicht die Materialgruppe, sondern der freigegebene Aufbau aus Belag, Unterlage und Estrich.",
     takeaway: "Addiere die Wärmedurchlasswiderstände von Belag und Unterlage aus den Datenblättern und gleiche die Summe mit der Heizungsplanung ab. Prüfe außerdem, ob das Produkt für dein Heizsystem freigegeben ist, welche Oberflächentemperatur gilt und ob der Estrich belegreif ist. Erst dann lohnt sich der Vergleich von Optik und Preis.",
     sections: [
