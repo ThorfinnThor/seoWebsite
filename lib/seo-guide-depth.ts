@@ -435,6 +435,7 @@ const SEO_GUIDE_DEPTH_INITIAL: Record<string, SeoGuideDepth> = {
       { label: "Profile und Ständerwerk", href: "/haus/innenausbau/trockenbau-profile-staenderwerk/", description: "Grundraster, Randprofile und zusätzliche Ständer getrennt planen." },
       { label: "OSB unter Rigips oder doppelt Rigips", href: "/ratgeber/vergleiche/trockenbau/trockenbau-gipskarton-standard-oder-osb-gips-installationen/", description: "Wann eine OSB-Lage statt der zweiten Gipslage hilft, etwa für Anbauteile an der Installationswand." },
       { label: "Schallschutz: Gipsfaser oder Zementbauplatte", href: "/ratgeber/vergleiche/trockenbau/trockenbau-gipsfaser-oder-zementbauplatte-schallschutz/", description: "Warum das geprüfte Wandsystem mehr zählt als der Plattenname." },
+      { label: "Rigips auf OSB schrauben", href: "/ratgeber/rigips-auf-osb-schrauben/", description: "Schrauben, Abstand und Fugenversatz, wenn die Gipslage auf OSB statt auf Gips kommt." },
     ],
   },
 };

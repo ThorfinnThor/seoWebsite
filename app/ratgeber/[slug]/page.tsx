@@ -25,5 +25,5 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const path = `/ratgeber/${guide.slug}/`;
   const dataInsight = getGuideDataInsight(path);
   const rewrite = SEO_GUIDE_REWRITES[guide.slug] ? SEO_GUIDE_REWRITES_UPDATED : undefined;
-  return <GuidePage {...guide} path={path} updated={rewrite?.label ?? dataInsight?.updatedLabel ?? "August 2026"} updatedAt={rewrite?.iso ?? dataInsight?.updatedAt} dataInsight={dataInsight} breadcrumbs={[{ label: "Start", href: "/" }, { label: "Ratgeber", href: "/ratgeber/" }, ...(topic ? [{ label: topic.name, href: `/ratgeber/thema/${topic.slug}/` }] : []), { label: guide.title }]} />;
+  return <GuidePage {...guide} path={path} updated={rewrite?.label ?? guide.published?.label ?? dataInsight?.updatedLabel ?? "August 2026"} updatedAt={rewrite?.iso ?? guide.published?.iso ?? dataInsight?.updatedAt} publishedAt={guide.published?.iso} dataInsight={dataInsight} breadcrumbs={[{ label: "Start", href: "/" }, { label: "Ratgeber", href: "/ratgeber/" }, ...(topic ? [{ label: topic.name, href: `/ratgeber/thema/${topic.slug}/` }] : []), { label: guide.title }]} />;
 }

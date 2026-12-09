@@ -279,6 +279,8 @@ function installationWall<T extends EditorialGuide>(guide: T): T {
       { label: "Trockenbaumaterial berechnen", href: "/haus/innenausbau/trockenbau-rechner/", description: "Wandfläche, Lagen und Materialrahmen der Vorwand mit eigenen Maßen bestimmen." },
       { label: "Trockenbauprofile planen", href: "/haus/innenausbau/trockenbau-profile-staenderwerk/", description: "Ständerraster und Hohlraumtiefe passend zu Leitungen festlegen." },
       { label: "Einfach oder doppelt beplankt", href: "/ratgeber/trockenbauwand-einfach-oder-doppelt-beplankt/", description: "Die Zahl der Plattenlagen als Teil des Systems einordnen." },
+      { label: "Rigips auf OSB schrauben", href: "/ratgeber/rigips-auf-osb-schrauben/", description: "Schrauben, Abstände, Fugenversatz und Feuchte, wenn Gipskarton auf die OSB-Lage kommt." },
+      { label: "Dachausbau: OSB oder Rigips", href: "/ratgeber/dachausbau-osb-oder-rigips/", description: "Welche Beplankung an Dachschräge und Kniestock passt, mit Dampfbremse und Brandschutz." },
     ],
   } as T;
 }
@@ -664,6 +666,8 @@ function osbSoundLayer<T extends EditorialGuide>(guide: T): T {
       { label: "Einfach oder doppelt beplankt", href: "/ratgeber/trockenbauwand-einfach-oder-doppelt-beplankt/", description: "Die zweite Plattenlage als Teil des Wandsystems betrachten." },
       { label: "Gipskarton oder OSB für die Installationswand", href: "/ratgeber/vergleiche/trockenbau/trockenbau-gipskarton-standard-oder-osb-gips-installationen/", description: "Die OSB-Lage als Befestigungslösung für Leitungen und Anbauteile planen." },
       { label: "Trockenbauplatten berechnen", href: "/haus/innenausbau/trockenbau-platten-berechnen/", description: "Plattenfläche nach Seiten und Lagen für beide Varianten rechnen." },
+      { label: "Rigips auf OSB schrauben", href: "/ratgeber/rigips-auf-osb-schrauben/", description: "Wie die Gipslage auf OSB befestigt wird, ohne dass Fugen reißen oder Feuchte eingeschlossen wird." },
+      { label: "Dachausbau: OSB oder Rigips", href: "/ratgeber/dachausbau-osb-oder-rigips/", description: "Dieselbe Frage an der Dachschräge, wo Dampfbremse und Brandschutz mitentscheiden." },
     ],
   } as T;
 }

@@ -8,6 +8,7 @@ import type { GuideExample, GuideSource } from "@/lib/guide-enrichments";
 import { capitalizeGuide } from "@/lib/editorial-style";
 import { SEO_GUIDE_DEPTH } from "@/lib/seo-guide-depth";
 import { SEO_GUIDE_REWRITES } from "@/lib/seo-guide-rewrites";
+import { SEO_GUIDES_DRYWALL_CLUSTER } from "@/lib/seo-guides-drywall-cluster";
 import { SEO_GUIDES_SCENARIOS } from "@/lib/seo-guides-scenarios";
 import { SEO_GUIDES_WAVE2 } from "@/lib/seo-guides-wave2";
 
@@ -28,6 +29,8 @@ export type SeoGuide = {
   limitation?: string;
   sources?: GuideSource[];
   example?: GuideExample;
+  /** First publication of guides written after the August 2026 launch. */
+  published?: { iso: string; label: string };
 };
 
 const SEO_GUIDES_INITIAL: readonly SeoGuide[] = [
@@ -247,6 +250,7 @@ const RAW_SEO_GUIDES: readonly SeoGuide[] = [
   ...SEO_GUIDES_INITIAL,
   ...SEO_GUIDES_WAVE2,
   ...SEO_GUIDES_SCENARIOS,
+  ...SEO_GUIDES_DRYWALL_CLUSTER,
 ];
 
 export const SEO_GUIDES: readonly SeoGuide[] = RAW_SEO_GUIDES.map((guide) => capitalizeGuide({ ...guide, ...SEO_GUIDE_REWRITES[guide.slug] }));

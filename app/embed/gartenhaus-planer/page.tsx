@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 import { GardenHousePlanner } from "@/app/garten/gartenhaus-planer/GardenHousePlanner";
+import { EmbedFrame } from "@/components/embed/EmbedFrame";
 
 export const metadata: Metadata = {
   title: "Gartenhaus-Planer Embed",
@@ -8,10 +9,5 @@ export const metadata: Metadata = {
 };
 
 export default function GardenHousePlannerEmbedPage() {
-  return (
-    <div className="embed-route">
-      <h1 className="embed-route__title">Gartenhaus-Planer</h1>
-      <GardenHousePlanner />
-    </div>
-  );
+  return <EmbedFrame slug="gartenhaus-planer"><GardenHousePlanner /></EmbedFrame>;
 }

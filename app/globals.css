@@ -1429,3 +1429,10 @@ body:has(.embed-route) #main {
 .drywall-costs .data-table-wrap table { min-width: 0; }
 .drywall-costs .data-table-wrap th, .drywall-costs .data-table-wrap td { padding: 11px 12px; }
 .drywall-costs__note { color: var(--muted); font-size: .88rem; }
+.embed-route__source { margin: 12px 0 0; font-size: .85rem; text-align: center; }
+.embed-route__source a { color: var(--green-2); }
+.embed-overview__item { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); }
+.embed-snippet { display: grid; gap: 8px; margin-top: 12px; }
+.embed-snippet label { font-weight: 700; font-size: .9rem; }
+.embed-snippet textarea { width: 100%; padding: 12px; border: 1px solid var(--line); border-radius: 6px; font: .82rem/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; resize: vertical; }
+.embed-snippet .button { justify-self: start; }

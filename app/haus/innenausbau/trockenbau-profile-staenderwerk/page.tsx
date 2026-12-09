@@ -2,8 +2,8 @@ import { createPageMetadata } from "@/lib/metadata";
 import { GuidePage } from "@/components/seo/GuidePage";
 
 export const metadata = createPageMetadata({
-  title: "Trockenbau-Profile und Ständerwerk planen",
-  description: "Grundraster, Ständeranzahl, Boden- und Deckenprofile, Wandhöhe, Öffnungen und Anschlüsse im Trockenbau einordnen.",
+  title: "Ständerwerk im Trockenbau: CW- und UW-Profile planen",
+  description: "Ständerwerk im Trockenbau planen: wie viele CW-Ständer, welcher Achsabstand, welche UW-Profile. Mit Rechenweg, Wandhöhe, Öffnungen und Anschlüssen.",
   path: "/haus/innenausbau/trockenbau-profile-staenderwerk/",
   kind: "article",
 });
