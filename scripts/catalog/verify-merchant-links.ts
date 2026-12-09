@@ -32,6 +32,11 @@ export function merchantTarget(offer: Pick<OfferBase, "merchantUrl" | "affiliate
   }
 }
 
+function hostOf(offer: OfferBase): string {
+  const target = merchantTarget(offer);
+  return target ? new URL(target).hostname : "none";
+}
+
 export async function verifyOfferLink(offer: OfferBase, product: ProductBase, fetcher: Fetcher = fetch): Promise<LinkVerificationStatus> {
   const target = merchantTarget(offer);
   if (!target) return "unknown";
@@ -52,9 +57,22 @@ export async function verifyOfferLink(offer: OfferBase, product: ProductBase, fe
   }
 }
 
+/** How long a confirmed offer stays confirmed while the shop blocks the check. */
+export const KEEP_CONFIRMED_DAYS = 45;
+
 export function applyLinkVerification(offer: OfferBase, status: LinkVerificationStatus, checkedAt: string): OfferBase | undefined {
   if (status === "not-found" || status === "identity-mismatch") return undefined;
+  // Many shops block requests from CI servers. A block says nothing about the offer, so a
+  // recent confirmation stays until it is older than KEEP_CONFIRMED_DAYS.
+  if ((status === "blocked" || status === "unknown") && isRecentlyConfirmed(offer, checkedAt)) return offer;
   return { ...offer, linkVerificationStatus: status, linkVerifiedAt: checkedAt };
+}
+
+function isRecentlyConfirmed(offer: OfferBase, checkedAt: string): boolean {
+  if (offer.linkVerificationStatus !== "verified" && offer.linkVerificationStatus !== "redirect-ok") return false;
+  if (!offer.linkVerifiedAt) return false;
+  const age = Date.parse(checkedAt) - Date.parse(offer.linkVerifiedAt);
+  return Number.isFinite(age) && age >= 0 && age <= KEEP_CONFIRMED_DAYS * 86_400_000;
 }
 
 function identityConfirmed(product: ProductBase, offer: OfferBase, haystack: string): boolean {
@@ -84,7 +102,12 @@ async function run(): Promise<void> {
   }
   const tasks = loaded.flatMap(({ file, catalog, products }) => catalog.offers.map((offer, index) => ({ file, index, offer, product: products.get(offer.productId) })).filter((task) => task.product)).slice(0, limit);
   const checkedAt = new Date().toISOString();
-  const results = await concurrentMap(tasks, 8, async (task) => ({ key: `${task.file}:${task.index}`, status: await verifyOfferLink(task.offer, task.product!) }));
+  const results = await concurrentMap(tasks, 8, async (task) => ({ key: `${task.file}:${task.index}`, host: hostOf(task.offer), status: await verifyOfferLink(task.offer, task.product!) }));
+  const byHost: Record<string, Partial<Record<LinkVerificationStatus, number>>> = {};
+  for (const result of results) {
+    const counts = (byHost[result.host] ??= {});
+    counts[result.status] = (counts[result.status] ?? 0) + 1;
+  }
   const statusByKey = new Map(results.map((result) => [result.key, result.status]));
   for (const result of results) totals[result.status] += 1;
   for (const { file, catalog } of loaded) {
@@ -108,7 +131,7 @@ async function run(): Promise<void> {
   const checked = tasks.length;
   const invalid = totals["identity-mismatch"] + totals["not-found"];
   if (checked > 0 && invalid / checked > 0.05) console.warn(`Warning: ${Math.round((invalid / checked) * 1000) / 10}% of checked offers have invalid targets.`);
-  console.log(JSON.stringify({ checked, write, statuses: totals }, null, 2));
+  console.log(JSON.stringify({ checked, write, statuses: totals, byHost }, null, 2));
 }
 
 async function concurrentMap<T, R>(items: T[], concurrency: number, mapper: (item: T) => Promise<R>): Promise<R[]> {
