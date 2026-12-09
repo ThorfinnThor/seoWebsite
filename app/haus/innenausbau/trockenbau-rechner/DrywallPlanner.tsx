@@ -10,6 +10,7 @@ import { PrintResultAction } from "@/components/planner/PrintResultAction";
 import { ResultProductJump } from "@/components/product/ResultProductJump";
 import { calculateDrywallPlan } from "@/lib/drywall/rules";
 import { DrywallInputSchema, type DrywallInput } from "@/lib/drywall/types";
+import { DrywallCostEstimate } from "./DrywallCostEstimate";
 import { ReferenceProductList } from "@/components/product/ReferenceProductList";
 import { ProjectProductRecommendations } from "@/components/product/ProjectProductRecommendations";
 import { REFERENCE_PRODUCTS, setReferenceQuantities } from "@/lib/reference-products";
@@ -36,7 +37,7 @@ const TITLES = [
   "Welche Wandfläche möchtest du bekleiden?",
   "Welche Plattenlage soll mengenmäßig vorbereitet werden?",
   "Welche Unterkonstruktion und Anforderungen sind vorgesehen?",
-  "Dein Trockenbau-Mengenrahmen",
+  "Dein Trockenbau-Mengenrahmen mit Kosten",
 ];
 
 const parseInput = (value: unknown) => {
@@ -98,6 +99,7 @@ export function DrywallPlanner() {
         <article><span className="component-icon" aria-hidden="true">╫</span><div><p className="eyebrow">Profile</p><h3>{plan.baselineStudCount} Ständer im ungestörten Grundraster</h3><p>{plan.trackBarCount} Boden-/Deckenprofilstäbe à {format(input.trackBarLengthM)} m für {format(plan.trackLengthWithReserveM)} m mit 10 % Längenreserve.</p><strong>{input.openingCount} Öffnung{input.openingCount === 1 ? "" : "en"}: Zusatzprofile und Stürze noch ergänzen.</strong></div></article>
         <article><span className="component-icon" aria-hidden="true">≋</span><div><p className="eyebrow">Hohlraum & Ergänzungen</p><h3>{input.includeInsulation ? `${format(plan.insulationAreaM2)} m² Dämmfläche` : "Keine Dämmung eingerechnet"}</h3><p>Schrauben, Dübel, Dichtungs- und Fugenmaterial sowie Anschluss- und Kantenteile bleiben bewusst außerhalb der Pauschalmenge.</p><strong>Nur ein vollständiger freigegebener Aufbau erfüllt Brand-, Schall- oder Feuchteanforderungen.</strong></div></article>
       </div>
+      <DrywallCostEstimate plan={plan} />
       <ProjectProductRecommendations requirements={{ vertical: "drywall", requiredKinds: ["board", "profile", "fastening", "joint", ...(input.includeInsulation ? ["insulation" as const] : []), "sealing"], purchaseAreaM2: plan.purchaseAreaM2, boardLengthMm: input.boardLengthM * 1000, boardWidthMm: input.boardWidthM * 1000, boardCount: plan.boardCount, profileLengthMm: input.trackBarLengthM * 1000, trackBarCount: plan.trackBarCount, moistureRequired: input.moistureExposure, fireOrAcousticRequired: input.fireOrAcousticRequirement, insulationRequired: input.includeInsulation }} />
       <ReferenceProductList items={setReferenceQuantities(REFERENCE_PRODUCTS.drywall, { "drywall-boards": `${plan.boardCount} Platten`, "drywall-profiles": `${plan.trackBarCount} Schienenstäbe + ${plan.baselineStudCount} Ständer`, "drywall-screws": `${format(plan.totalCladdingAreaM2)} m² Bekleidung`, "drywall-joint": `${format(plan.totalCladdingAreaM2)} m² Fugenfläche`, "drywall-insulation": input.includeInsulation ? `${format(plan.insulationAreaM2)} m²` : "nicht aktiviert", "drywall-sealing": input.moistureExposure || input.fireOrAcousticRequirement ? "nach Systemanforderung" : "für Anschlüsse" })} />
       <div className="warning-panel"><h3>Vor Bestellung und Ausführung prüfen</h3><ul>{plan.warnings.map((warning) => <li key={warning}>{warning}</li>)}<li>Bestandsbauteile, Boden und Decke, Leitungsverlauf, Türzargen, Lasten, Bewegungsfugen und spätere Befestigungen in einem konkreten Wandplan koordinieren.</li></ul></div>
@@ -105,7 +107,7 @@ export function DrywallPlanner() {
     </div>}
 
     {formError && <p className="field-error calculator-error" role="alert">{formError}</p>}
-    <div className="calculator-actions">{step > 1 && <button className="button button--back" type="button" onClick={() => { resetValidation(); goToStep(Math.max(1, step - 1)); }}>← Zurück</button>}{step < 4 && <button className="button button--primary" type="button" onClick={next}>{step === 3 ? "Mengenrahmen berechnen" : "Weiter"} <span aria-hidden="true">→</span></button>}{step === 4 && <button className="button button--back" type="button" onClick={() => goToStep(1)}>Eingaben ändern</button>}</div>
+    <div className="calculator-actions">{step > 1 && <button className="button button--back" type="button" onClick={() => { resetValidation(); goToStep(Math.max(1, step - 1)); }}>← Zurück</button>}{step < 4 && <button className="button button--primary" type="button" onClick={next}>{step === 3 ? "Mengen und Kosten berechnen" : "Weiter"} <span aria-hidden="true">→</span></button>}{step === 4 && <button className="button button--back" type="button" onClick={() => goToStep(1)}>Eingaben ändern</button>}</div>
   </CalculatorShell>;
 }
 
